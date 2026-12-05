@@ -3,11 +3,11 @@
 More to come here...
 
 ## 🎄 Advent of Code
-I'm a big fan of Advent of Code. Not for competing but for learning, training, trying... and all those Dijkstra memes on Reddit.
+I'm a big fan of Advent of Code. Not for competing, but for learning, training, trying... and all those Dijkstra memes on Reddit.
 
 | Year | Technique | Repo | ⭐ AoC |
 |----|-------|------|-------|
-| [2026](https://adventofcode.com/2026) | TDD (Python) | [aoc2026](https://github.com/jonatanskogsfors/aoc2026) | 2 / 25 |
+| [2026](https://adventofcode.com/2026) | TDD (Python) | [aoc2026](https://github.com/jonatanskogsfors/aoc2026) | 10 / 25 |
 | [2025](https://adventofcode.com/2025) | TDD (Python) | [aoc2025](https://github.com/jonatanskogsfors/aoc2025) | 20 / 25 |
 | [2024](https://adventofcode.com/2024) | TDD (Python) | [aoc2024](https://github.com/jonatanskogsfors/aoc2024) | 40 / 50 |
 | [2023](https://adventofcode.com/2023) | TDD (Python) | [aoc2023](https://github.com/jonatanskogsfors/aoc2023) | 40 / 50 |
